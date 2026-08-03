@@ -1,8 +1,17 @@
 # Hi, I'm Anca 👋
 
-QA Engineer with experience since 2022
+QA Engineer with experience since 2022.
 
-Stack: GitHub + Cursor + Codex
+Stack: GitHub • Cursor • Codex
+
+💼 Available for freelance QA:
+
+* Manual testing
+* Test automation
+* Test cases
+
+Need tests or automated tests?
+Feel free to reach out for paid work or if you have an interesting project.
 
 Some of my projects:
 
